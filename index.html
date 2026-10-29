@@ -13,8 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&family=Outfit:wght@400;700;900&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet"
-href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 
 <body>
@@ -29,7 +28,9 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 <li><a href="testimonials.html">Testimonials</a></li>
                 <li><a href="contact.html">Contact</a></li>
             </ul>
-            <a href="join.html" class="cta-btn small">Join Now</a>
+            <button type="button" id="loginBtn" class="cta-btn small">
+                Login / Sign Up
+            </button>
             <div class="hamburger">
                 <span></span>
                 <span></span>
@@ -209,22 +210,22 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
                 <div class="gallery-item">
                     <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&q=80"
                         alt="Gallery 5">
-                
+
                 </div>
                 <div class="gallery-item">
                     <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&q=80"
                         alt="Gallery 6">
                 </div>
-                    <div class="gallery-overlay">
-                        <div class="gallery-icon">
-                            <svg viewBox="0 0 24 24" width="24" height="24">
-                                <path fill="currentColor"
-                                    d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
-                            </svg>
-                        </div>
+                <div class="gallery-overlay">
+                    <div class="gallery-icon">
+                        <svg viewBox="0 0 24 24" width="24" height="24">
+                            <path fill="currentColor"
+                                d="M21 19V5c0-1.1-.9-2-2-2H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2zM8.5 13.5l2.5 3.01L14.5 12l4.5 6H5l3.5-4.5z" />
+                        </svg>
                     </div>
                 </div>
-                <!-- <div class="gallery-item">
+            </div>
+            <!-- <div class="gallery-item">
                     <img src="https://images.unsplash.com/photo-1526506118085-60ce8714f8c5?auto=format&fit=crop&q=80"
                         alt="Gallery 6">
                 </div> -->
@@ -270,81 +271,168 @@ href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
     </main>
 
     <footer class="footer">
-    <div class="footer-container">
+        <div class="footer-container">
 
-        <!-- Gym Info -->
-        <div class="footer-box">
-            <h2 class="logo">FIT<span>ZONE</span></h2>
-            <p>
-                Transform your body, build your confidence, and achieve your
-                fitness goals with professional trainers and world-class
-                equipment.
-            </p>
+            <!-- Gym Info -->
+            <div class="footer-box">
+                <h2 class="logo">FIT<span>ZONE</span></h2>
+                <p>
+                    Transform your body, build your confidence, and achieve your
+                    fitness goals with professional trainers and world-class
+                    equipment.
+                </p>
 
-            <div class="social-icons">
-                <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
-                <a href="https://www.instagram.com/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
-                <a href="https://x.com/" target="_blank"><i class="fab fa-twitter"></i></a>
-                <a href="https://www.youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://x.com/" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.youtube.com/" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
             </div>
+
+            <!-- Quick Links -->
+            <div class="footer-box">
+                <h3>Quick Links</h3>
+
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="">Classes</a></li>
+                    <li><a href="#">Trainers</a></li>
+                    <li><a href="pricing.html">Pricing</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Services -->
+            <div class="footer-box">
+                <h3>Our Services</h3>
+
+                <ul>
+                    <li>Personal Training</li>
+                    <li>Strength Training</li>
+                    <li>Cardio Fitness</li>
+                    <li>Yoga Classes</li>
+                    <li>Body Building</li>
+                    <li>Nutrition Plans</li>
+                </ul>
+            </div>
+
+            <!-- Contact -->
+            <div class="footer-box">
+                <h3>Contact Info</h3>
+
+                <p><i class="fas fa-map-marker-alt"></i> Jaipur, Rajasthan</p>
+
+                <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+
+                <p><i class="fas fa-envelope"></i> info@fitzone.com</p>
+
+                <h4>Working Hours</h4>
+
+                <p>Mon - Sat : 5:00 AM - 11:00 PM</p>
+                <p>Sunday : 6:00 AM - 8:00 PM</p>
+
+            </div>
+
         </div>
 
-        <!-- Quick Links -->
-        <div class="footer-box">
-            <h3>Quick Links</h3>
-
-            <ul>
-                <li><a href="#">Home</a></li>
-                <li><a href="about.html">About</a></li>
-                <li><a href="">Classes</a></li>
-                <li><a href="#">Trainers</a></li>
-                <li><a href="pricing.html">Pricing</a></li>
-                <li><a href="contact.html">Contact</a></li>
-            </ul>
+        <div class="footer-bottom">
+            <p>
+                © 2026 FITZONE Gym. All Rights Reserved | Designed by Ronak
+            </p>
         </div>
 
-        <!-- Services -->
-        <div class="footer-box">
-            <h3>Our Services</h3>
+    </footer>
 
-            <ul>
-                <li>Personal Training</li>
-                <li>Strength Training</li>
-                <li>Cardio Fitness</li>
-                <li>Yoga Classes</li>
-                <li>Body Building</li>
-                <li>Nutrition Plans</li>
-            </ul>
+   
+
+<!-- Login / Signup Modal -->
+<div id="authModal" class="auth-modal" aria-hidden="true">
+    <div class="auth-backdrop" id="authBackdrop"></div>
+
+    <div class="auth-card" role="dialog"
+         aria-modal="true" aria-labelledby="authTitle">
+
+        <button type="button" id="closeAuth"
+                class="auth-close" aria-label="Close login form">
+            &times;
+        </button>
+
+        <div class="auth-brand">IRON<span>PEAK</span></div>
+
+        <h2 id="authTitle">Welcome Back</h2>
+        <p id="authSubtitle">Sign in to continue your fitness journey.</p>
+
+        <div class="auth-tabs">
+            <button type="button" id="showLogin" class="active">
+                Login
+            </button>
+            <button type="button" id="showSignup">
+                Sign Up
+            </button>
         </div>
 
-        <!-- Contact -->
-        <div class="footer-box">
-            <h3>Contact Info</h3>
+        <div id="authMessage" class="auth-message"
+             role="status" aria-live="polite"></div>
 
-            <p><i class="fas fa-map-marker-alt"></i> Jaipur, Rajasthan</p>
+        <form id="authForm">
+            <div id="nameField" class="auth-field" hidden>
+                <label for="authName">Full Name</label>
+                <input id="authName" type="text"
+                       autocomplete="name" maxlength="100"
+                       placeholder="Enter your name">
+            </div>
 
-            <p><i class="fas fa-phone"></i> +91 98765 43210</p>
+            <div class="auth-field">
+                <label for="authEmail">Email Address</label>
+                <input id="authEmail" type="email"
+                       autocomplete="email" required
+                       placeholder="you@example.com">
+            </div>
 
-            <p><i class="fas fa-envelope"></i> info@fitzone.com</p>
+            <div class="auth-field">
+                <label for="authPassword">Password</label>
+                <input id="authPassword" type="password"
+                       autocomplete="current-password"
+                       minlength="6" required
+                       placeholder="Enter your password">
+            </div>
 
-            <h4>Working Hours</h4>
+            <div id="confirmField" class="auth-field" hidden>
+                <label for="authConfirm">Confirm Password</label>
+                <input id="authConfirm" type="password"
+                       autocomplete="new-password"
+                       minlength="6" placeholder="Confirm password">
+            </div>
 
-            <p>Mon - Sat : 5:00 AM - 11:00 PM</p>
-            <p>Sunday : 6:00 AM - 8:00 PM</p>
+            <button type="button" id="forgotPassword"
+                    class="auth-forgot">
+                Forgot password?
+            </button>
 
-        </div>
+            <button type="submit" id="authSubmit"
+                    class="auth-submit">
+                Login
+            </button>
+        </form>
 
-    </div>
+        <div class="auth-divider"><span>OR</span></div>
 
-    <div class="footer-bottom">
-        <p>
-            © 2026 FITZONE Gym. All Rights Reserved | Designed by Ronak
+        <button type="button" id="googleSignIn"
+                class="auth-google">
+            <span class="google-g">G</span>
+            Continue with Google
+        </button>
+
+        <p class="auth-terms">
+            By continuing, you agree to our website's terms and privacy policy.
         </p>
     </div>
+</div>
+ <script src="main.js"></script>
+<script type="module" src="auth.js"></script>
 
-</footer>
-
-    <script src="main.js"></script>
 </body>
 
 </html>
