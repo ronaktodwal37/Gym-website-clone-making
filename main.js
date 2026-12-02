@@ -107,7 +107,7 @@ document.addEventListener('DOMContentLoaded', () => {
     // const tSuccess = document.getElementById('t-success');
 
     const renderTestimonial = (t) => {
-        const card = document.createElement('div');
+        // const card = document.createElement('div');
         card.className = 'testimonial-card';
 
         const userInfo = document.createElement('div');
