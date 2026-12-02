@@ -102,7 +102,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     // Testimonials: load from localStorage and handle submissions
     const testimonialsKey = 'ironpeak_testimonials';
-    const testimonialsContainer = document.querySelector('.testimonials-container');
+    // const testimonialsContainer = document.querySelector('.testimonials-container');
     const testimonialForm = document.getElementById('testimonialForm');
     const tSuccess = document.getElementById('t-success');
 
