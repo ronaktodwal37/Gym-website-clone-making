@@ -104,7 +104,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const testimonialsKey = 'ironpeak_testimonials';
     // const testimonialsContainer = document.querySelector('.testimonials-container');
     // const testimonialForm = document.getElementById('testimonialForm');
-    // const tSuccess = document.getElementById('t-success');
+    const tSuccess = document.getElementById('t-success');
 
     const renderTestimonial = (t) => {
         const card = document.createElement('div');
